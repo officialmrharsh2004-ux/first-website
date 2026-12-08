@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Singh | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Abhishek<span>.</span></h2>
+ 
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+ 
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+ 
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="tagline">HELLO, I'M</p>
+            <h1>Abhishek Singh</h1>
+            <h2>Zoho Developer & Backend Developer</h2>
+            <p>
+                I build business applications, automate workflows,
+                develop backend solutions and create meaningful dashboards.
+            </p>
+ 
+            <a href="#projects" class="btn">View My Work</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+    </section>
+ 
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a developer passionate about building business applications,
+            backend systems and data-driven solutions. I work with Zoho Creator,
+            Zoho Analytics, Python, Django and SQL to solve real-world problems.
+        </p>
+    </section>
+ 
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+ 
+        <div class="skills-container">
+            <div class="skill">HTML & CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Zoho Creator</div>
+            <div class="skill">Zoho Analytics</div>
+            <div class="skill">Deluge</div>
+            <div class="skill">Python</div>
+            <div class="skill">Django</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Power BI</div>
+            <div class="skill">Flutter</div>
+        </div>
+    </section>
+ 
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+ 
+        <div class="project-container">
+ 
+            <div class="project-card">
+                <h3>SmartBill</h3>
+                <p>Invoice processing and billing application using Flutter,
+                   Django and OCR technology.</p>
+            </div>
+ 
+            <div class="project-card">
+                <h3>Sales Dashboard</h3>
+                <p>Business dashboards with KPIs, reports and
+                   automated analytics.</p>
+            </div>
+ 
+            <div class="project-card">
+                <h3>AI Invoice Scanner</h3>
+                <p>AI-powered invoice data extraction and
+                   document processing solution.</p>
+            </div>
+ 
+        </div>
+    </section>
+ 
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+ 
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+ 
+        <p id="message"></p>
+    </section>
+ 
+    <footer>
+        <p>© 2026 Abhishek Singh. All Rights Reserved.</p>
+    </footer>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
